@@ -1,0 +1,85 @@
+{
+  "Landing": {
+    "tagline": "Beauty Has An Address",
+    "heroTitle": "Experience the Natural Beauty",
+    "heroSubtitle": "Discover Oman's mountains, deserts, beaches, and centuries of culture. Your journey to authentic Arabian experiences starts here.",
+    "planYourTrip": "Plan Your Trip",
+    "exploreDestinations": "Explore Destinations",
+    "featuredDestinations": "Discover Top Destinations",
+    "featuredSubtitle": "Curated experiences across Oman's most captivating regions",
+    "viewAll": "View All",
+    "thingsToDo": "Things To Do",
+    "tripTypes": {
+      "cultural": "Cultural",
+      "adventure": "Adventure",
+      "family": "Family",
+      "relaxed": "Relaxed"
+    },
+    "regions": "Regions",
+    "categories": {
+      "mountain": "Mountain",
+      "desert": "Desert",
+      "beach": "Sea & Beach",
+      "culture": "Culture",
+      "nature": "Nature",
+      "food": "Food"
+    }
+  },
+  "Destinations": {
+    "title": "Destinations",
+    "filterBy": "Filter by",
+    "category": "Category",
+    "region": "Region",
+    "season": "Season",
+    "sortBy": "Sort by",
+    "popularity": "Popularity",
+    "cost": "Estimated Cost",
+    "ascending": "Ascending",
+    "descending": "Descending",
+    "noResults": "No destinations match your filters.",
+    "saveInterest": "Save",
+    "saved": "Saved",
+    "removeInterest": "Remove"
+  },
+  "DestinationDetail": {
+    "recommendedMonths": "Recommended months",
+    "crowdLevel": "Crowd level",
+    "visitDuration": "Visit duration",
+    "minutes": "minutes",
+    "hours": "hours",
+    "mapPreview": "Location",
+    "low": "Low",
+    "high": "High"
+  },
+  "Planner": {
+    "title": "Plan Your Trip",
+    "tripDuration": "Trip duration",
+    "days": "days",
+    "budgetTier": "Budget tier",
+    "low": "Low",
+    "medium": "Medium",
+    "luxury": "Luxury",
+    "travelMonth": "Travel month",
+    "travelIntensity": "Travel intensity",
+    "relaxed": "Relaxed",
+    "balanced": "Balanced",
+    "packed": "Packed",
+    "preferredCategories": "Preferred categories",
+    "generate": "Generate Itinerary",
+    "regionAllocation": "Region allocation",
+    "dayByDay": "Day-by-day itinerary",
+    "totalDistance": "Total distance",
+    "costBreakdown": "Cost breakdown",
+    "fuel": "Fuel",
+    "tickets": "Tickets",
+    "food": "Food",
+    "hotel": "Hotel",
+    "total": "Total",
+    "whySelected": "Why this stop was selected",
+    "month": "Month"
+  },
+  "Common": {
+    "loading": "Loading...",
+    "error": "Something went wrong"
+  }
+}

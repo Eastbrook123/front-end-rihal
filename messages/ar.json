@@ -1,0 +1,85 @@
+{
+  "Landing": {
+    "tagline": "الجمال له عنوان",
+    "heroTitle": "اختبر الجمال الطبيعي",
+    "heroSubtitle": "اكتشف جبال عُمان وصحاريها وشواطئها وقروناً من الثقافة. رحلتك نحو تجارب عربية أصيلة تبدأ هنا.",
+    "planYourTrip": "خطط لرحلتك",
+    "exploreDestinations": "استكشف الوجهات",
+    "featuredDestinations": "اكتشف أفضل الوجهات",
+    "featuredSubtitle": "تجارب مختارة عبر أكثر مناطق عُمان سحراً",
+    "viewAll": "عرض الكل",
+    "thingsToDo": "أشياء يمكن ممارستها",
+    "tripTypes": {
+      "cultural": "ثقافي",
+      "adventure": "مغامرة",
+      "family": "عائلي",
+      "relaxed": "مريح"
+    },
+    "regions": "المناطق",
+    "categories": {
+      "mountain": "جبل",
+      "desert": "صحراء",
+      "beach": "بحر وشاطئ",
+      "culture": "ثقافة",
+      "nature": "طبيعة",
+      "food": "طعام"
+    }
+  },
+  "Destinations": {
+    "title": "الوجهات",
+    "filterBy": "تصفية حسب",
+    "category": "الفئة",
+    "region": "المنطقة",
+    "season": "الموسم",
+    "sortBy": "ترتيب حسب",
+    "popularity": "الشعبية",
+    "cost": "التكلفة المقدرة",
+    "ascending": "تصاعدي",
+    "descending": "تنازلي",
+    "noResults": "لا توجد وجهات تطابق الفلاتر.",
+    "saveInterest": "حفظ",
+    "saved": "محفوظ",
+    "removeInterest": "إزالة"
+  },
+  "DestinationDetail": {
+    "recommendedMonths": "الأشهر الموصى بها",
+    "crowdLevel": "مستوى الازدحام",
+    "visitDuration": "مدة الزيارة",
+    "minutes": "دقيقة",
+    "hours": "ساعة",
+    "mapPreview": "الموقع",
+    "low": "منخفض",
+    "high": "مرتفع"
+  },
+  "Planner": {
+    "title": "خطط لرحلتك",
+    "tripDuration": "مدة الرحلة",
+    "days": "أيام",
+    "budgetTier": "مستوى الميزانية",
+    "low": "منخفض",
+    "medium": "متوسط",
+    "luxury": "فاخر",
+    "travelMonth": "شهر السفر",
+    "travelIntensity": "كثافة الرحلة",
+    "relaxed": "مريح",
+    "balanced": "متوازن",
+    "packed": "مكثف",
+    "preferredCategories": "الفئات المفضلة",
+    "generate": "إنشاء المسار",
+    "regionAllocation": "توزيع المناطق",
+    "dayByDay": "المسار اليومي",
+    "totalDistance": "المسافة الإجمالية",
+    "costBreakdown": "تفصيل التكاليف",
+    "fuel": "وقود",
+    "tickets": "تذاكر",
+    "food": "طعام",
+    "hotel": "فندق",
+    "total": "الإجمالي",
+    "whySelected": "لماذا تم اختيار هذه المحطة",
+    "month": "الشهر"
+  },
+  "Common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ ما"
+  }
+}
